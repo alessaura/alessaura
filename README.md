@@ -5,9 +5,9 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/e.vil404/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.link/wajyd3)
 
-## 👩‍💻 Desenvolvedora Full Stack & UX Designer
+## 👩‍💻 Engenheira de Prompt | Desenvolvedora Full Stack & UX Designer
 
-> Profissional multifacetada com mais de 3 anos de experiência combinando desenvolvimento full stack e design de UX/UI. Expertise em projetos end-to-end, desde wireframes até infraestrutura cloud, com foco em performance e experiência intuitiva.
+> Profissional multifacetada com mais de 3 anos de experiência em desenvolvimento full stack, design de UX/UI e engenharia de prompt. Especializada em agentes conversacionais com IA, criação de prompts estruturados e otimização de interações. Expertise em projetos end-to-end, desde wireframes até infraestrutura cloud, com foco em performance e experiência intuitiva.
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alessaura&theme=tokyonight" alt="Alessaura's streak" />
@@ -15,7 +15,22 @@
 
 ## 🚀 Experiência Profissional
 
-### 💼 Dry Telecom (Barueri, SP) | Set 2024 – Atual
+### 🤖 Monest (Remota) | Dez 2025 – Atual
+**Engenheira de Prompt**
+- Design e otimização de agentes conversacionais com IA
+- Criação de prompts estruturados, personas, fluxos de diálogo e regras de negócio
+- Integração com backend e avaliação contínua de performance
+- Garantia de respostas consistentes, seguras e alinhadas a objetivos de produto e compliance
+- **Skills**: Inteligência Artificial, Programação, LLM Determinística, n8n, IA Prompting
+
+### 🎨 Instituto de Embalagens (Barueri, SP) | Mai 2025 – Dez 2025
+**Web Designer**
+- Desenvolvimento de sites, landing pages e interfaces responsivas com foco em UX/UI
+- Integração de automações com RD Station para geração de leads e nutrição de contatos
+- Edições de vídeo para campanhas digitais e conteúdo institucional
+- Planejamento e entrega de projetos com foco em performance e identidade visual
+
+### 💼 Dry Telecom (Barueri, SP) | Set 2024 – Mai 2025
 **Desenvolvedora Full Stack**
 - Arquitetura de soluções full stack com React.js + TypeScript e Laravel + PostgreSQL
 - Otimização de performance com AWS: CloudFront, Lambda e DynamoDB
