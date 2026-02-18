@@ -15,11 +15,36 @@
 
 ## 🚀 Experiência Profissional
 
-### 💼 Dry Telecom (Barueri, SP) | Set 2024 – Atual
+### 🤖 Monest | dez 2025 – Atual  
+**Engenheira de Prompt**
+
+- Arquitetura e evolução de agentes conversacionais voltados para negociação, cobrança e pesquisa de satisfação
+- Estruturação de system prompts escaláveis 
+- Modelagem de fluxos multi-turn com foco em previsibilidade e redução de comportamento probabilístico indesejado
+- Integração com ferramentas de backend 
+- Avaliação contínua de performance com datasets estruturados e análise de runs
+- Colaboração direta com produto e engenharia para evolução arquitetural de agentes multi-cliente
+- Padronização de diretrizes técnicas para criação de novos agentes com foco em segurança, compliance e impacto de negócio
+
+### 🖥️ Instituto de Embalagens | mai 2025 – dez 2025  
+**Web Designer**
+
+- Desenvolvimento de landing pages estratégicas com foco em conversão e geração de leads
+- Estruturação de automações integradas com RD Station
+- Otimização de performance e estruturação de páginas para campanhas digitais
+- Criação de identidade visual aplicada a eventos e produtos do setor de embalagens
+- Participação no planejamento estratégico digital e melhoria contínua de presença online
+
+### 💼 Dry Telecom | set 2024 – mai 2025  
 **Desenvolvedora Full Stack**
-- Arquitetura de soluções full stack com React.js + TypeScript e Laravel + PostgreSQL
-- Otimização de performance com AWS: CloudFront, Lambda e DynamoDB
-- Design de interfaces responsivas e prototipagem de wireframes
+
+- Desenvolvimento e manutenção de aplicações React.js + TypeScript
+- Estruturação de APIs com Laravel e PostgreSQL
+- Implementação de soluções em AWS (CloudFront, Lambda, DynamoDB)
+- Criação de wireframes e definição de interface com foco em usabilidade
+- Atuação em ambiente ágil (Scrum/Kanban)
+- Otimização de performance e escalabilidade de sistemas internos
+
 
 ### 💻 Flip.net | Mar 2024 – Set 2024
 **Estagiária de Suporte Técnico & UX**
